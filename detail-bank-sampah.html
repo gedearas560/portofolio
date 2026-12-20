@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portofolio | Bank Sampah</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="detail-project">
+
+        <h1>Sistem Informasi <span>Bank Sampah</span></h1>
+
+        <p>
+            Detail proyek pengembangan website
+            Bank Sampah BUMDes.
+        </p>
+
+        <img
+            src="assets/bank-sampah.png"
+            alt="Tampilan Website Bank Sampah"
+            class="detail-image"
+            id="dashboard-preview"
+        >
+
+        <div class="lightbox" id="image-lightbox">
+            <span class="lightbox-close" id="lightbox-close">&times;</span>
+
+            <img
+                src="assets/bank-sampah.png"
+                alt="Dashboard Bank Sampah ukuran besar"
+                class="lightbox-image"
+            >
+        </div>
+
+        <div class="detail-description">
+            <h2>Tentang Proyek</h2>
+
+            <p>
+                Sistem Informasi Bank Sampah merupakan website
+                yang dikembangkan untuk membantu pengelolaan
+                sampah di lingkungan BUMDes di Desa Giri Emas. 
+                Sistem ini bertujuan mempermudah pencatatan nasabah, pengelolaan sampah,
+                serta proses penukaran produk menggunakan saldo uang dan 
+                pemberian poin kepada nasabah.
+            </p>
+        </div>
+        <div class="detail-features">
+            <h2>Fitur Utama</h2>
+
+            <div class="feature-list">
+
+                <div class="feature-item">
+                    <h3>📊 Dashboard Admin</h3>
+                    <p>Menampilkan ringkasan informasi dan aktivitas utama Bank Sampah dalam satu halaman.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>👤 Data Nasabah</h3>
+                    <p>Mengelola informasi data nasabah, nomor HP nasabah, poin nasabah, jenis kelamin nasabah, dan saldo yang dimiliki setiap nasabah.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>♻️ Data Sampah</h3>
+                    <p>Menampilkan informasi jenis sampah, kategori,dan harga sampah yang diterima Bank Sampah.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>💰 Transaksi Sampah</h3>
+                    <p>Mencatat transaksi penyetoran sampah, meliputi jenis sampah, berat, dan nilai transaksi nasabah.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>📦 Daftar Produk</h3>
+                    <p>Mengelola data produk sembako yang tersedia, termasuk nama produk, harga, diskon, dan stok barang.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>🎁 Penukaran Produk</h3>
+                    <p>Memfasilitasi nasabah untuk menukarkan poin yang telah dikumpulkan dengan produk sembako yang tersedia.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>📊 Laporan Bank Sampah</h3>
+                    <p>Menampilkan laporan transaksi sampah, laporan data nasabah, laporan produk, serta laporan penukaran produk.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="detail-technologies">
+            <h2>Teknologi yang Digunakan</h2>
+
+            <div class="technology-list">
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+           <!-- ALUR SISTEM -->
+            <section class="system-flow">
+
+                <h2>Alur Sistem Bank Sampah</h2>
+
+                <p>
+                    Berikut merupakan tahapan proses pengelolaan sampah
+                    hingga penukaran produk oleh nasabah.
+                </p>
+
+                <div class="flow-container">
+
+                    <div class="flow-item">
+                        <div class="flow-number">01</div>
+                        <h3>Penyetoran Sampah</h3>
+                        <p>
+                            Nasabah membawa sampah yang sudah dipilah
+                            ke Bank Sampah untuk disetorkan.
+                        </p>
+                    </div>
+
+                    <div class="flow-item">
+                        <div class="flow-number">02</div>
+                        <h3>Penimbangan Sampah</h3>
+                        <p>
+                            Petugas menimbang sampah dan mencatat
+                            jenis serta berat sampah yang disetorkan.
+                        </p>
+                   </div>
+
+                    <div class="flow-item">
+                        <div class="flow-number">03</div>
+                        <h3>Pencatatan Transaksi</h3>
+                        <p>
+                            Admin memasukkan jenis sampah, berat atau jumlah,
+                            serta harga sampah melalui komputer.
+                        </p>
+                    </div>
+
+                    <div class="flow-item">
+                        <div class="flow-number">04</div>
+                        <h3>Perhitungan Saldo dan Poin</h3>
+                        <p>
+                            Sistem menghitung nilai sampah berdasarkan
+                            kategori dan harga, kemudian mencatat saldo
+                            uang serta poin bonus nasabah. 
+                        </p>
+                    </div>
+
+                    <div class="flow-item">
+                        <div class="flow-number">05</div>
+                        <h3>Pengelolaan Saldo Nasabah</h3>
+                        <p>
+                            Admin dapat melihat dan mengelola saldo uang
+                            serta riwayat transaksi setiap nasabah.
+                        </p>
+                    </div>
+
+                    <div class="flow-item">
+                        <div class="flow-number">06</div>
+                        <h3>Penukaran Produk</h3>
+                        <p>
+                            Nasabah menggunakan saldo uang yang dimiliki
+                            untuk membeli produk sembako yang tersedia.
+                        </p>
+                    </div>
+
+                </div>
+                    
+            </section>
+
+            <!-- TANTANGAN DAN SOLUSI -->
+            <section class="challenge-section">
+
+                <h2>Tantangan dan Solusi</h2>
+
+                <p>
+                    Beberapa tantangan dalam pengelolaan Bank Sampah
+                    yang dibantu melalui sistem informasi ini.
+                </p>
+
+                <div class="challenge-container">
+                    <!-- KARTU 1 -->
+                    <div class="challenge-card">
+                        <h3>Pencatatan Transaksi</h3>
+                        <p>
+                            <strong>Tantangan:</strong> Pencatatan transaksi
+                            sampah membutuhkan pengelolaan data yang rapi.
+                        </p>
+                        <p>
+                            <strong>Solusi:</strong> Admin dapat mencatat
+                            transaksi melalui sistem komputer.
+                        </p>
+                    </div>
+
+                    <!-- KARTU 2 -->
+                    <div class="challenge-card">
+                        <h3>Perbedaan Harga Sampah</h3>
+                        <p>
+                            <strong>Tantangan:</strong> Setiap jenis sampah
+                            memiliki harga dan kategori yang berbeda.
+                        </p>
+                        <p>
+                            <strong>Solusi:</strong> Sistem menyediakan
+                            pengelolaan harga berdasarkan jenis sampah.
+                        </p>
+                    </div>
+
+                    <!-- KARTU 3 -->
+                    <div class="challenge-card">
+                        <h3>Pengelolaan Saldo dan Poin</h3>
+                        <p>
+                            <strong>Tantangan:</strong> Saldo uang dan poin
+                            bonus nasabah perlu dicatat secara terpisah.
+                        </p>
+                        <p>
+                            <strong>Solusi:</strong> Sistem membantu admin
+                            mengelola saldo dan poin bonus nasabah.
+                        </p>
+                    </div>
+
+                    <!-- KARTU 4 -->
+                    <div class="challenge-card">
+                        <h3>Pengelolaan Produk</h3>
+                        <p>
+                            <strong>Tantangan:</strong> Data produk sembako
+                            dan stok barang perlu dikelola.
+                        </p>
+                        <p>
+                            <strong>Solusi:</strong> Admin dapat mengelola
+                            informasi produk dan ketersediaan stok.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- GALERI PROYEK -->
+            <section class="gallery-section">
+
+                <h2>Galeri Proyek</h2>
+
+                <p>
+                    Berikut merupakan beberapa tampilan halaman
+                    dari Sistem Informasi Bank Sampah.
+                </p>
+
+                <div class="gallery-container">
+                    <div class="gallery-item">
+                        <img src="assets/galeri/dashboard.png" alt="Dashboard Admin">
+                        <h3>Dashboard</h3>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/galeri/data-sampah.png" alt="Data Sampah">
+                        <h3>Data Sampah</h3>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/galeri/transaksi-sampah.png" alt="Transaksi Sampah">
+                        <h3>Transaksi Sampah</h3>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/galeri/data-nasabah.png" alt="Data Nasabah">
+                        <h3>Data Nasabah</h3>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/galeri/manajemen-produk.png" alt="Manajemen Produk">
+                        <h3>Manajemen Produk</h3>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/galeri/penukaran-produk.png" alt="Penukaran Produk">
+                        <h3>Penukaran Produk</h3>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/galeri/laporan.png" alt="Laporan Bank Sampah">
+                        <h3>Laporan</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- LIGHTBOX GALERI -->
+            <div class="lightbox" id="gallery-lightbox">
+                <span class="lightbox-close" id="gallery-lightbox-close">&times;</span>
+                <img src="" alt="Preview Galeri" class="lightbox-image" id="gallery-lightbox-image">
+            </div>
+
+        </div>
+
+    </section>
+    <a href="index.html#home" class="back-button">
+        ← Kembali ke Portofolio
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
