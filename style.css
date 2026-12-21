@@ -1629,3 +1629,35 @@ main {
         opacity: 1 !important;
     }
 }
+
+/* DETAIL PROJECT MOBILE */
+@media (max-width: 768px) {
+    .detail-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 25px auto;
+        box-sizing: border-box;
+    }
+}
+
+/* DETAIL DESCRIPTION MOBILE */
+@media (max-width: 768px) {
+    .detail-description {
+        width: 100%;
+        max-width: 100%;
+        margin: 35px auto;
+        padding: 22px;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .detail-description h2 {
+        font-size: 22px;
+    }
+
+    .detail-description p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
