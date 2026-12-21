@@ -307,4 +307,22 @@ ctx.    fillRect(0, 0, canvas.width, canvas.height);
             }
         });
     }
+
+    // HAMBURGER MENU
+    const menuToggle = document.getElementById("menu-toggle");
+    const mobileNavLinks = document.querySelector(".nav-links");
+
+    if (menuToggle && mobileNavLinks) {
+
+        menuToggle.addEventListener("click", () => {
+            mobileNavLinks.classList.toggle("show");
+        });
+
+        // Tutup menu setelah salah satu link diklik
+        mobileNavLinks.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+                mobileNavLinks.classList.remove("show");
+            });
+        });
+    }
 });
