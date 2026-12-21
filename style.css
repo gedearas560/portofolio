@@ -1624,6 +1624,8 @@ main {
     }
 
     .nav-links.show {
-        display: flex;
+        display: flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
     }
 }
